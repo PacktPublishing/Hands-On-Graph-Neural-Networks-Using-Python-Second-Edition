@@ -5,4 +5,4 @@ networkx==3.6.1
 pandas==2.3.3
 numpy==2.3.5
 matplotlib==3.10.8
-certifi==2026.5.20
+certifi==2026.10.18
