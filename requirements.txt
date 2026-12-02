@@ -30,7 +30,7 @@ pandas==2.3.3
 scikit-learn==1.8.0
 networkx==3.6.1
 matplotlib==3.10.8
-certifi==2026.5.20
+certifi==2026.10.18
 
 # Dimensionality reduction (Chapter 03)
 umap-learn==0.5.12
