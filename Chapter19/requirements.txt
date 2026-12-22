@@ -1,6 +1,6 @@
 torch==2.5.1
 torch-geometric==2.8.0.post1
-transformers==5.15.1
+transformers==5.25.0
 accelerate==1.14.0
 peft==0.21.2
 sentencepiece==0.2.2
